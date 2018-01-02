@@ -2,7 +2,7 @@ Vũng Tàu là “quê hương” của món bánh bông lan trứng muối vậ
 
 ![](https://media-exp2.licdn.com/mpr/mpr/AAIAAwDGAAoAAQAAAAAAAAuaAAAAJDFkZWRkNzgyLWM0NTgtNDAyMi04NTlmLTFiNjc3NDkxYTJkMg.jpg)
 
-Xem thêm các [cách làm bánh bông lan ngon đơn giản tại nhà](https://www.linkedin.com/pulse/cach-lam-banh-bong-lan-ngon-don-gian-nhat-tai-nha-tran-trong-hoa) tại ngonlam.vn bạn nhé.
+Xem thêm các [cách làm bánh bông lan ngon đơn giản tại nhà](https://www.linkedin.com/pulse/cach-lam-banh-bong-lan-ngon-don-gian-nhat-tai-nha-tran-trong-hoa) tại **ngonlam.vn** bạn nhé.
 ## Nguyên liệu cho cách làm bánh bông lan bằng nồi cơm điện
 * 100gr bột mì
 * 1/4 quả chanh
