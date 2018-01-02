@@ -1,5 +1,7 @@
 Vũng Tàu là “quê hương” của món bánh bông lan trứng muối vậy nhưng TPHCM mới là nơi gây ra “cơn sốt” với các người trẻ. Chỉ từ các chiếc bánh đơn sơ thời điểm đến Sài Gòn, bánh bông lan trứng muối đã được biến tấu để trở thành đa dạng và cuốn hút hơn cực kì nhiều. Nếu các bạn là tín đồ của món bánh “đặc biệt” này thì hãy cùng theo chân ngonlam.vn và cùng khám phá các cửa hàng có khả năgn tìm mua bánh bông lan thơm ngon "nứt vách" nhé!
+
 ![](https://media-exp2.licdn.com/mpr/mpr/AAIAAwDGAAoAAQAAAAAAAAuaAAAAJDFkZWRkNzgyLWM0NTgtNDAyMi04NTlmLTFiNjc3NDkxYTJkMg.jpg)
+
 Xem thêm các [cách làm bánh bông lan ngon đơn giản tại nhà](https://www.linkedin.com/pulse/cach-lam-banh-bong-lan-ngon-don-gian-nhat-tai-nha-tran-trong-hoa) tại ngonlam.vn bạn nhé.
 ## Nguyên liệu cho cách làm bánh bông lan bằng nồi cơm điện
 * 100gr bột mì
